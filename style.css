@@ -118,8 +118,8 @@ table td { padding: 15px; border-bottom: 1px solid #eee; text-align: center; }
     
 
 }
-#nav_bar {
+/* #nav_bar {
     border: 8px solid rgba(153, 10, 10, 0.959); /* 紅色實線邊框 */
     min-height: 50px;      /* 給它一個最小高度，不然沒內容時它會扁到看不見 */
     
-}
+} */
