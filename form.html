@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>課程簡介 - 睡覺訓練營</title>
+    <script>
+        function fnHelp() {
+            alert("起來重睡!!!!");
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <nav><div class="container"><a href="index.html" class="logo">睡覺訓練營</a>
+<ul>
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">專業團隊</a></li>
+                <li><a href="courses.html">我的夢遊</a></li>
+                <li><a href="tools.html">催眠工具</a></li>
+                <li><a href="testimonials.html">神蹟見證</a></li>
+                <li><a href="form.html">夢境紀錄</a></li>
+</ul>
+    </div></nav> -->
+<script src="nav_bar.js"></script>
+<div id="nav_bar"></div>
+    <section class="container">
+        <h2>睡眠記錄表單</h2>
+      
+        <table>
+         <form>
+        <fieldset>
+            <legend>個人資料</legend>
+            姓名：<input type="text" name="txtName"><br>
+            信箱：<input type="email" name="txtMail">
+        </fieldset>
+        <fieldset>
+            <legend>睡眠品質</legend>
+            <input type="checkbox" name="chk" value=" 9">一覺到天亮~
+            <input type="checkbox" name="chk" value=" 10">睡到家人會過來檢查是否還有呼吸
+            <input type="checkbox" name="chk" value=" 11">睡睡醒醒
+            <input type="checkbox" name="chk" value=" 11">夜長夢多
+            <input type="checkbox" name="chk" value=" 11">夢醒時分
+            <input type="checkbox" name="chk" value=" 11">起床還是很累
+            <head>
+    <meta charset="utf-8" />
+    <title></title>
+    <legend></legend>
+    <script>
+        function fnChange() {
+            document.getElementById("span_salary").innerText =
+                document.getElementById("txtSalary").value;    
+        }
+    </script>
+</head>
+<body>
+    <form>
+        優劣：<input type="range" id="txtSalary" onchange="fnChange();"
+                     value="100" step="5" max="100" min="0"  />
+                   <span id="span_salary">100</span><br />
+    </form>
+</body>
+            
+        </fieldset>
+          <fieldset>
+            <legend>睡覺時數</legend>
+            <select>
+                <option>9小時</option>
+                <option>10小時</option>
+                <option>11小時</option>
+                <option>12小時</option>
+ 
+            </select>
+            <fieldset>
+                <textarea rows="4" cols="30">昨晚夢見什麼....?</textarea>
+            </fieldset>
+        </fieldset>
+        <input type="datetime-local">
+        <p>
+          <input type="submit" value="送出" >
+          <input type="reset" value="重設"onclick="fnHelp();"/> 
+        </p>
+    </form>
+          
+        </table>
+        
+    </section>
+</body>
+<br><br><br><br><br><br>
+    <br><br><br><br><br>
+    <br><br><br><br><br><br>
+    <br><br><br><br><br><br>
+</html>

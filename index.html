@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>睡覺訓練營 | 睡出更好的自己</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        .betterme{
+            color: #d3bbbb; 
+           
+        }
+        .betterme:hover{
+            transform: scale(1.5);
+            font-size: 72px;
+            animation:btm 2s infinite;
+            transition:  0.5s;
+
+        }
+        @keyframes btm{
+            0%{color: #9ecf17;}
+            25%{color: #175f69;}
+            50%{color: #4822f0;}
+            100%{color: #691722;}
+        }
+
+        .Endorsement {
+            position: absolute;
+            z-index:1500 ; 
+        }
+            .Endorsement img {
+                width: 100%;
+            }
+
+           
+       
+        
+        #cat {
+            width: 250px;
+            transform: translate(140px,500px) rotate(15deg);
+            transition:ease-out 1s;
+            
+           
+        }
+            #cat:hover {
+                transform: translate(200px,50px) rotate(800deg) ;
+                
+                }
+
+        #cat2 {
+        width: 300px;
+        margin-top: 163px;
+        transform-origin: top;
+        animation-name: logo-animation;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+
+        }
+        #cat2:hover{
+            animation: paused;
+
+        }
+            @keyframes logo-animation {
+            0% {
+                transform: rotate(0deg);
+            }
+             25% {
+                transform: rotate(30deg);
+                opacity:0.8;
+            }
+
+            50% {
+                transform: rotate(-30deg);
+                opacity:0.98;
+            }
+              50% {
+                transform: rotate(10deg);
+                opacity:0.8;
+            }
+
+            100% {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <div id="cat2" class="Endorsement"><img src="img/dtc-logo.png"></div>
+    <div id="cat" class="Endorsement"><img src="img/dtc-logo.png"></div>
+
+    <!-- <nav>
+        <div class="container">
+            <a href="index.html" class="logo">睡覺訓練營</a>
+            <ul>
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">專業團隊</a></li>
+                <li><a href="courses.html">我的夢遊</a></li>
+                <li><a href="tools.html">催眠工具</a></li>
+                <li><a href="testimonials.html">神蹟見證</a></li>
+                <li><a href="form.html">夢境紀錄</a></li>
+            </ul>
+        </div>
+    </nav> -->
+<script src="nav_bar.js"></script>
+<div id="nav_bar"></div>
+
+    <header class="hero">
+        <style>
+  
+            .bt{
+                display:inline-block;
+                background-color: #121817;
+                color: rgb(143, 136, 136);
+                text-decoration: none;
+                font-weight: bold;
+             
+            
+                padding: 12px 35px;
+                margin: 20px;
+                border-radius: 50px;
+                transition-duration: 5s;
+                transform-origin: center;
+
+            }
+            .bt:hover{
+                transform: scale(2);
+                color: #ff00dd;
+                font-size: larger;
+                transition-duration: 0.8s;
+            }
+            
+
+
+
+
+
+        </style>
+        <div class="container">
+            <h1 class="betterme">睡出更好的自己</h1> 
+            <p>專業科學化訓練，助你突破個人 PB</p><br>
+            <a href="courses.html" class="btn">查看課程</a>
+            <a href="courses.html" class="bt">查看特效</a>
+        </div>
+    </header>
+
+   <div style="height: 500px; width: 100%;"></div>
+
+
+    <!-- 
+        【情境 B 教學註解】
+        如果要製作一個釘在畫面右下角的按鈕，請將樣式加在 button 標籤中。
+    -->
+    <button style="
+       
+        position: fixed; right: 20px; top:300px;
+        width: 150px;height: 150px;
+        background-image: url('img/4c3f0ba709a90708e70fe82225f08778.gif'); 
+        background-repeat: no-repeat; 
+        background-position: center; /* 讓圖片在按鈕內置中 */
+        background-size: contain;    /* 讓圖片完整呈現在按鈕中 */
+        
+        /* 4. 輔助樣式：拿掉按鈕預設的醜邊框與底色 */
+        border: none;
+        background-color: transparent;
+        cursor: pointer; /* 滑鼠滑過時顯示手指圖標 */
+        color: #bb2f85;        /* 文字顏色：白色 */
+        font-size: 34px;       /* 文字大小：24 像素 */
+        font-weight: bold;     /* 文字加粗（選用，讓字更清楚） */
+        
+    ">
+        進入夢鄉
+        <!-- 這是按鈕內部，您可以留白，或寫字，例如：按我 -->
+        
+    </button>
+    
+
+</body>
+
+</html>
